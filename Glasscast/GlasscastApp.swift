@@ -1,9 +1,3 @@
-//
-//  GlasscastApp.swift
-//  Glasscast
-//
-//  Created by Mriganka De on 19/01/26.
-//
 
 import SwiftUI
 
@@ -11,7 +5,9 @@ import SwiftUI
 struct GlasscastApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GlassEffectContainer {
+                ContentView()
+            }
         }
     }
 }

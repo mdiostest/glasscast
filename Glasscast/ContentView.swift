@@ -1,24 +1,23 @@
-//
-//  ContentView.swift
-//  Glasscast
-//
-//  Created by Mriganka De on 19/01/26.
-//
 
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+    @StateObject private var appViewModel = AppViewModel()
 
-#Preview {
-    ContentView()
+    var body: some View {
+        switch appViewModel.route {
+        case .auth:
+            AuthView(onAuthenticated: {
+                Task {
+                    await appViewModel.handleSignedIn()
+                }
+            })
+        case .main:
+            MainTabView(onSignedOut: {
+                Task {
+                    await appViewModel.handleSignedOut()
+                }
+            })
+        }
+    }
 }

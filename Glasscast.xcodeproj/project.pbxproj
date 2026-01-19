@@ -6,13 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1686A9642F1E2C11006EEA2A /* Supabase.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 1686A9632F1E2C10006EEA2A /* Supabase.xcconfig */; };
+		1686A9672F1E31E8006EEA2A /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 1686A9662F1E31E8006EEA2A /* Supabase */; };
+		16E55B2C2F1E2B1700316337 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 16E55B2B2F1E2B1700316337 /* Auth */; };
+		16E55B2E2F1E2B1700316337 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 16E55B2D2F1E2B1700316337 /* Functions */; };
+		16E55B302F1E2B1700316337 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 16E55B2F2F1E2B1700316337 /* PostgREST */; };
+		16E55B322F1E2B1700316337 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 16E55B312F1E2B1700316337 /* Realtime */; };
+		16E55B342F1E2B1700316337 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 16E55B332F1E2B1700316337 /* Storage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1603BA9F2F1E18CA00952C10 /* Glasscast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Glasscast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1686A9632F1E2C10006EEA2A /* Supabase.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Supabase.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1686A9E42F1E9441006EEA2A /* Exceptions for "Glasscast" folder in "Glasscast" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1603BA9E2F1E18CA00952C10 /* Glasscast */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1603BAA12F1E18CA00952C10 /* Glasscast */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1686A9E42F1E9441006EEA2A /* Exceptions for "Glasscast" folder in "Glasscast" target */,
+			);
 			path = Glasscast;
 			sourceTree = "<group>";
 		};
@@ -23,6 +47,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				16E55B302F1E2B1700316337 /* PostgREST in Frameworks */,
+				16E55B2E2F1E2B1700316337 /* Functions in Frameworks */,
+				1686A9672F1E31E8006EEA2A /* Supabase in Frameworks */,
+				16E55B2C2F1E2B1700316337 /* Auth in Frameworks */,
+				16E55B342F1E2B1700316337 /* Storage in Frameworks */,
+				16E55B322F1E2B1700316337 /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +62,9 @@
 		1603BA962F1E18CA00952C10 = {
 			isa = PBXGroup;
 			children = (
+				1686A9632F1E2C10006EEA2A /* Supabase.xcconfig */,
 				1603BAA12F1E18CA00952C10 /* Glasscast */,
+				1686A9652F1E31E8006EEA2A /* Frameworks */,
 				1603BAA02F1E18CA00952C10 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +75,13 @@
 				1603BA9F2F1E18CA00952C10 /* Glasscast.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1686A9652F1E31E8006EEA2A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +104,12 @@
 			);
 			name = Glasscast;
 			packageProductDependencies = (
+				16E55B2B2F1E2B1700316337 /* Auth */,
+				16E55B2D2F1E2B1700316337 /* Functions */,
+				16E55B2F2F1E2B1700316337 /* PostgREST */,
+				16E55B312F1E2B1700316337 /* Realtime */,
+				16E55B332F1E2B1700316337 /* Storage */,
+				1686A9662F1E31E8006EEA2A /* Supabase */,
 			);
 			productName = Glasscast;
 			productReference = 1603BA9F2F1E18CA00952C10 /* Glasscast.app */;
@@ -94,6 +139,9 @@
 			);
 			mainGroup = 1603BA962F1E18CA00952C10;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1603BAA02F1E18CA00952C10 /* Products */;
 			projectDirPath = "";
@@ -109,6 +157,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1686A9642F1E2C11006EEA2A /* Supabase.xcconfig in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -127,6 +176,7 @@
 /* Begin XCBuildConfiguration section */
 		1603BAA82F1E18CD00952C10 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1686A9632F1E2C10006EEA2A /* Supabase.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -191,6 +241,7 @@
 		};
 		1603BAA92F1E18CD00952C10 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1686A9632F1E2C10006EEA2A /* Supabase.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -256,6 +307,7 @@
 				DEVELOPMENT_TEAM = R5G6924AVD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Glasscast/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -269,12 +321,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.MD.Glasscast.Glasscast;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPABASE_ANON_KEY = sb_publishable_h6xwx0coG6la2VD3726baA_gkhbApzH;
+				SUPABASE_URL = "https://uitjqatssxcrtanteepp.supabase.co";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				WEATHER_API_KEY = 0c850db806a8ad30ce7b424636939341;
 			};
 			name = Debug;
 		};
@@ -288,6 +343,7 @@
 				DEVELOPMENT_TEAM = R5G6924AVD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Glasscast/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -301,12 +357,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.MD.Glasscast.Glasscast;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPABASE_ANON_KEY = sb_publishable_h6xwx0coG6la2VD3726baA_gkhbApzH;
+				SUPABASE_URL = "https://uitjqatssxcrtanteepp.supabase.co";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				WEATHER_API_KEY = 0c850db806a8ad30ce7b424636939341;
 			};
 			name = Release;
 		};
@@ -332,6 +391,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1686A9662F1E31E8006EEA2A /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		16E55B2B2F1E2B1700316337 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		16E55B2D2F1E2B1700316337 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		16E55B2F2F1E2B1700316337 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		16E55B312F1E2B1700316337 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		16E55B332F1E2B1700316337 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16E55B2A2F1E2B1700316337 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1603BA972F1E18CA00952C10 /* Project object */;
 }
